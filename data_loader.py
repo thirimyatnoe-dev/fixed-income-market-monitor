@@ -57,8 +57,3 @@ def parse_treasury_data(entries):
 
     return records
 
-entries = get_treasury_data()
-records = parse_treasury_data(entries)
-
-print(len(records))
-print(records[0])
